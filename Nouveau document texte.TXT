@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wax Dakhl - Premium Wax Products</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f8f9fa; }
+        .hero { background: linear-gradient(to right, #007bff, #28a745); color: white; padding: 50px 0; text-align: center; }
+        .product-card { transition: transform 0.3s; }
+        .product-card:hover { transform: scale(1.05); }
+        footer { background-color: #343a40; color: white; text-align: center; padding: 20px; }
+    </style>
+</head>
+<body>
+    <!-- Header/Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <h1>Welcome to Wax Dakhl</h1>
+            <p>Discover our premium wax products for all your needs.</p>
+        </div>
+    </header>
+
+    <!-- Products Section -->
+    <section class="container my-5">
+        <h2 class="text-center mb-4">Our Products</h2>
+        <div class="row">
+            <!-- Product 1 -->
+            <div class="col-md-3 mb-4">
+                <div class="card product-card h-100">
+                    <img src="file:///C:/Users/Roxxe/Desktop/WhatsApp%20Image%202025-12-07%20at%2014.29.44_a1b5f114.jpg" class="card-img-top" alt="ABZDAAD">
+                    <div class="card-body">
+                        <h5 class="card-title">ABZDAAD</h5>
+                        <p class="card-text">High-quality wax product designed for durability and shine. Perfect for professional use.</p>
+                        <a href="#" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="col-md-3 mb-4">
+                <div class="card product-card h-100">
+                    <img src="ile:///C:/Users/Roxxe/Desktop/WhatsApp%20Image%202025-12-07%20at%2014.30.21_6c56f6d4.jpg" class="card-img-top" alt="LGRANDI">
+                    <div class="card-body">
+                        <h5 class="card-title">LGRANDI</h5>
+                        <p class="card-text">Elegant and versatile wax solution for everyday applications. Long-lasting formula.</p>
+                        <a href="#" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 3 -->
+            <div class="col-md-3 mb-4">
+                <div class="card product-card h-100">
+                    <img src="file:///C:/Users/Roxxe/Desktop/WhatsApp%20Image%202025-12-07%20at%2014.29.44_0ae1e967.jpg" class="card-img-top" alt="POLAH">
+                    <div class="card-body">
+                        <h5 class="card-title">POLAH</h5>
+                        <p class="card-text">Innovative wax blend for superior protection and finish. Ideal for various surfaces.</p>
+                        <a href="#" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="col-md-3 mb-4">
+                <div class="card product-card h-100">
+                    <img src="file:///C:/Users/Roxxe/Desktop/WhatsApp%20Image%202025-12-07%20at%2014.29.45_7da30a73.jpg" class="card-img-top" alt="PALM V3">
+                    <div class="card-body">
+                        <h5 class="card-title">PALM V3</h5>
+                        <p class="card-text">Advanced wax technology in version 3, offering enhanced performance and eco-friendly options.</p>
+                        <a href="#" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 Wax Dakhl. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
